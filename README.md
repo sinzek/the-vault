@@ -1,4 +1,4 @@
-# HOMEWORK 5 - THE VAULT
+# THE VAULT
 By Chase Brock
 
 A randomly generated first-person maze with traps and powerups, built with pygame and OpenGL.
